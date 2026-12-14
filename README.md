@@ -112,9 +112,9 @@ approach: "Build it, break it, then automate it."
 
 ## 🏆 Highlights
 
-- **AWS Certified** – Solutions Architect Associate
-- **Active Contributor** – Open source automation tools
+- **Open Source Contributor** – Automation & DevOps tooling
 - **DevOps Focus** – Serverless, CI/CD, Infrastructure as Code
+- **Builder** – Event-driven systems, CLI tools, Cloud automation
 
 ---
 
