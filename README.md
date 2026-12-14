@@ -99,4 +99,32 @@ approach: "Build it, break it, then automate it."
   </a>
 </p>
 
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=PiyushThawkar-14&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PiyushThawkar-14&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+---
+
+## 🏆 Highlights
+
+- **AWS Certified** – Solutions Architect Associate
+- **Active Contributor** – Open source automation tools
+- **DevOps Focus** – Serverless, CI/CD, Infrastructure as Code
+
+---
+
+## 📝 Latest Updates
+
+<!-- BLOG-POST-LIST:START -->
+- Building Event-Driven Pipelines on AWS
+- Linux Command Mastery Through Games
+<!-- BLOG-POST-LIST:END -->
+
+---
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=120&section=footer&text=&fontSize=0" alt="">
